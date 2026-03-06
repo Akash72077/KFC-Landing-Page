@@ -5,9 +5,10 @@ import "./App.css"
 const App = () => {
   return (
     <div>
-      <NavBar/>
+       <NavBar/> 
+      {/* using the compnents where they required  */}
       <Hero/>
-    </div>
+    </div> 
   )
 }
 
